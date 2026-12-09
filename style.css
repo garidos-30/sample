@@ -1,0 +1,159 @@
+/* Main page styling */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 48px 20px;
+  background: #f3f5f9;
+  color: #202638;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: min(100%, 680px);
+  margin: 0 auto;
+  padding: 36px;
+  background: #ffffff;
+  border: 1px solid #e4e8f0;
+  border-radius: 18px;
+  box-shadow: 0 16px 45px rgba(25, 38, 64, 0.08);
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #5268d9;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(32px, 6vw, 46px);
+}
+
+.subtitle {
+  margin: 12px 0 30px;
+  color: #687187;
+  line-height: 1.6;
+}
+
+.task-form label {
+  display: block;
+  margin-bottom: 9px;
+  font-weight: 700;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px 14px;
+  border: 1px solid #d9deea;
+  border-radius: 9px;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: 3px solid #e1e6ff;
+  border-color: #5268d9;
+}
+
+button {
+  border: 0;
+  border-radius: 9px;
+  padding: 12px 16px;
+  background: #5268d9;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(0.94);
+}
+
+.task-section {
+  margin-top: 34px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.count {
+  color: #687187;
+  font-size: 13px;
+}
+
+ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 14px;
+  border: 1px solid #e7eaf1;
+  border-radius: 10px;
+}
+
+.delete-button {
+  padding: 8px 11px;
+  background: #e64b5d;
+  font-size: 13px;
+}
+
+.empty-message {
+  padding: 18px;
+  border-radius: 10px;
+  background: #f5f6fa;
+  color: #687187;
+  text-align: center;
+}
+
+footer {
+  margin-top: 32px;
+  padding-top: 18px;
+  border-top: 1px solid #edf0f5;
+  color: #687187;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+code {
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: #f0f2f8;
+  color: #394bb0;
+}
+
+@media (max-width: 520px) {
+  .container {
+    padding: 24px 18px;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+}

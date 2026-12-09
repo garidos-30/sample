@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git Classroom Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">GIT CLASSROOM PRACTICE</p>
+      <h1>My Task List</h1>
+      <p class="subtitle">A small website for practising Git branches, commits and pull requests.</p>
+    </header>
+
+    <form id="taskForm" class="task-form">
+      <label for="taskInput">Add a task</label>
+      <div class="input-row">
+        <input id="taskInput" type="text" placeholder="e.g. Learn Git branches" autocomplete="off">
+        <button type="submit">Add task</button>
+      </div>
+    </form>
+
+    <section class="task-section" aria-labelledby="tasksHeading">
+      <div class="section-heading">
+        <h2 id="tasksHeading">Tasks</h2>
+        <span id="taskCount" class="count">3 tasks</span>
+      </div>
+      <ul id="taskList">
+        <li class="task-item">
+          <span>Learn HTML</span>
+          <button class="delete-button" type="button">Delete</button>
+        </li>
+        <li class="task-item">
+          <span>Practise CSS</span>
+          <button class="delete-button" type="button">Delete</button>
+        </li>
+        <li class="task-item">
+          <span>Understand JavaScript</span>
+          <button class="delete-button" type="button">Delete</button>
+        </li>
+      </ul>
+      <p id="emptyMessage" class="empty-message" hidden>No tasks yet. Add one above!</p>
+    </section>
+
+    <footer>
+      <p>Practice idea: create a branch called <code>feature-delete-button</code> and improve this page.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
