@@ -26,7 +26,7 @@ taskForm.addEventListener("submit", function (event) {
   const deleteButton = document.createElement("button");
   deleteButton.className = "delete-button";
   deleteButton.type = "button";
-  deleteButton.textContent = "Delete";
+  deleteButton.textContent = "remove";
 
   listItem.append(taskName, deleteButton);
   taskList.appendChild(listItem);
